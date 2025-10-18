@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "django_video_processor"
+version = "0.1.0"
+description = "Приложение для работы с видео и управлением лайками."
+authors = ["Rasmus Guzman <rasim_guseinov@mail.ru>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+django = "^5.0"
+djangorestframework = "^3.14"
+psycopg2-binary = "^2.9"
+drf-spectacular = "^0.26"
+whitenoise = "^6.4"
+python-decouple = '3.8'
+django-filter = "^22.1"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest-django = "^4.5"
+black = "^23.7"
+flake8 = "^6.0"
+pre-commit = "^3.3"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
